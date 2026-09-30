@@ -1,0 +1,104 @@
+# Estado actual
+
+**Última actualización:** 2026-09-30
+
+---
+
+## Etapa actual
+
+**Etapa 1 — Fundamentos de programación y Computer Science**
+
+**Estado:** LISTA PARA INICIO
+
+---
+
+## Etapa anterior
+
+**Etapa 0 — Diagnóstico y Rebase**
+
+**Estado:** COMPLETADA
+
+---
+
+## Estado estructural
+
+El currículo maestro v1.0 está definido.
+
+El sistema académico persistente v1.0 está inicializado mediante:
+
+- Markdown;
+- Git;
+- expediente por competencias;
+- registro de evidencias;
+- estado operativo separado;
+- evaluaciones independientes;
+- registro de decisiones estructurales.
+
+La fuente de verdad externa del curso es el repositorio académico.
+
+---
+
+## Documentos inicializados
+
+- `README.md`
+- `curriculum/CURRICULUM_MAESTRO.md`
+- `curriculum/CHANGELOG_CURRICULAR.md`
+- `expediente/COMPETENCIAS.md`
+- `expediente/EVIDENCIAS.md`
+- `estado/ESTADO_ACTUAL.md`
+- `evaluaciones/README.md`
+- `decisiones/ADR-0001-sistema-academico.md`
+- `recursos/README.md`
+
+---
+
+## Línea base relevante
+
+### Fortalezas actuales
+
+- lógica;
+- debugging;
+- lectura causal de código;
+- descomposición básica;
+- intuición algorítmica;
+- experiencia práctica previa con APIs y SQLite.
+
+### Áreas que requieren consolidación
+
+- typing;
+- testing sistemático;
+- complejidad algorítmica;
+- invariantes;
+- diseño formal;
+- estructuras de datos;
+- SQL;
+- modelado relacional;
+- HTTP;
+- diseño de APIs;
+- Git;
+- terminal;
+- sistemas;
+- producción;
+- autonomía técnica.
+
+---
+
+## Criterio de ejecución
+
+La Etapa 1 seguirá el currículo maestro sin rediseñarlo continuamente.
+
+La velocidad será adaptativa:
+
+> el mapa no cambia; la velocidad sí.
+
+Los contenidos familiares podrán recorrerse más rápido si existe evidencia suficiente.
+
+Los contenidos débiles se trabajarán con mayor profundidad.
+
+---
+
+## Punto exacto de reanudación
+
+Abrir formalmente:
+
+**Etapa 1 → Unidad 1: modelo de ejecución, estado y referencias.**

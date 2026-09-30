@@ -1,0 +1,470 @@
+# Registro de evidencias
+
+**Última actualización:** 2026-09-30  
+**Estado:** línea base inicial tras Etapa 0
+
+Este archivo registra evidencias concretas utilizadas para justificar el expediente académico.
+
+No debe convertirse en un diario de sesiones.
+
+Solo se añaden evidencias cuando aportan información relevante sobre una o varias competencias.
+
+---
+
+# E-001 — Diagnóstico 1: producción desde cero
+
+**Fecha:** 2026-09  
+**Competencias relacionadas:** C1, C3, C4
+
+## Contexto
+
+Evaluación orientada a comprobar capacidad para comenzar desde una hoja en blanco y construir lógica funcional sin depender de una solución proporcionada.
+
+## Evidencia observada
+
+- Buena capacidad para iniciar una solución desde cero.
+- Buena descomposición básica del problema.
+- Capacidad para producir lógica funcional.
+- Comprensión suficiente del flujo general del programa.
+
+## Carencias detectadas
+
+- Algunos fallos de consistencia.
+- Invariantes no siempre identificados explícitamente.
+- Verificación todavía poco sistemática.
+- Typing débil.
+
+## Impacto académico
+
+Apoya:
+
+- C1 en nivel 3.
+- C3 en nivel 2.
+- Necesidad de reforzar contratos, invariantes y typing en Etapa 1.
+
+---
+
+# E-002 — Diagnóstico 2: lectura y debugging
+
+**Fecha:** 2026-09  
+**Competencias relacionadas:** C1, C4
+
+## Contexto
+
+Evaluación centrada en lectura causal de código existente, identificación de errores y comprensión de mutabilidad y efectos de estado.
+
+## Evidencia observada
+
+- Buena capacidad para seguir el flujo del código.
+- Identificación correcta de bugs.
+- Capacidad para corregir errores.
+- Comprensión de mutabilidad.
+- Comprensión de efectos producidos por estado compartido.
+
+## Carencias detectadas
+
+- Falta mejorar el diseño sistemático de tests de regresión.
+- Falta formalizar un proceso de debugging reproducible.
+
+## Impacto académico
+
+Apoya:
+
+- C1 en nivel 3.
+- C4 en nivel 2 con fortaleza específica en debugging.
+
+---
+
+# E-003 — Diagnóstico 3: agregación de eventos
+
+**Fecha:** 2026-09-28  
+**Competencias relacionadas:** C1, C2
+
+## Contexto
+
+Problema algorítmico de procesamiento y agregación de datos.
+
+## Evidencia observada
+
+- Buena intuición para transformar datos.
+- Capacidad para dividir el problema en operaciones comprensibles.
+- Uso funcional de estructuras de datos básicas.
+
+## Carencias detectadas
+
+- Falta justificar explícitamente la elección de estructura según las operaciones necesarias.
+- Falta analizar sistemáticamente el coste de la solución.
+
+## Impacto académico
+
+Refuerza la necesidad de formalizar estructuras de datos y complejidad en Etapa 1.
+
+---
+
+# E-004 — Diagnóstico 3: deduplicación preservando orden
+
+**Fecha:** 2026-09-28  
+**Competencias relacionadas:** C1, C2
+
+## Contexto
+
+Problema orientado a eliminar duplicados manteniendo el orden de aparición.
+
+## Evidencia observada
+
+- Capacidad para razonar sobre requisitos simultáneos.
+- Comprensión práctica del uso combinado de estructuras.
+- Buena intuición respecto a pertenencia y orden.
+
+## Carencias detectadas
+
+- Falta formalizar por qué ciertas estructuras ofrecen mejor coste que otras.
+- Falta expresar el análisis en términos de complejidad temporal y espacial.
+
+## Impacto académico
+
+Apoya C2 en nivel 2.
+
+---
+
+# E-005 — Diagnóstico 3: búsqueda en lista ordenada
+
+**Fecha:** 2026-09-28  
+**Competencias relacionadas:** C1, C2
+
+## Contexto
+
+Problema de búsqueda sobre una colección ordenada.
+
+## Evidencia observada
+
+- Deducción autónoma de la estrategia fundamental de búsqueda binaria.
+- Comprensión de la idea de descartar aproximadamente la mitad del espacio de búsqueda.
+- Buena intuición algorítmica sin depender de memorización previa.
+
+## Carencias detectadas
+
+- La búsqueda binaria no había sido estudiada formalmente.
+- Falta conectar la estrategia con O(log n).
+- Falta trabajar invariantes del algoritmo.
+- Falta mayor precisión al analizar costes.
+
+## Impacto académico
+
+Es una evidencia importante de potencial en razonamiento algorítmico.
+
+No justifica todavía C2 nivel 3 porque falta formalización y transferencia sistemática.
+
+---
+
+# E-006 — Diagnóstico 4 parcial: diseño y responsabilidades
+
+**Fecha:** 2026-09-30  
+**Competencias relacionadas:** C3, C4
+
+## Contexto
+
+Análisis de una función de registro de pedidos que mezclaba validación, cálculo, creación de datos, estado global y presentación.
+
+## Evidencia observada
+
+El estudiante identificó correctamente responsabilidades como:
+
+- validación del cliente;
+- validación de productos;
+- cálculo del total;
+- aplicación de descuento;
+- creación del pedido;
+- modificación de la colección de pedidos;
+- salida por consola.
+
+Ante crecimiento de la aplicación, identificó la conveniencia de separar:
+
+- validaciones;
+- generación del pedido;
+- presentación.
+
+Tras aclarar el escenario de base de datos y email, reconoció correctamente que persistencia y notificación deberían separarse en responsabilidades distintas.
+
+## Carencias detectadas
+
+- La separación de responsabilidades todavía aparece más como intuición que como marco formal.
+- Testing mostró una carencia clara de criterio para seleccionar comportamientos relevantes.
+- Tendencia a asociar inicialmente testing con probar líneas individuales.
+
+## Impacto académico
+
+Apoya C3 en nivel 2.
+
+Refuerza la decisión de reconstruir testing desde fundamentos dentro de Etapa 2.
+
+---
+
+# E-007 — Experiencia previa: FastAPI + SQLite
+
+**Fecha:** 2026-07  
+**Competencias relacionadas:** C5, C6, C9
+
+## Contexto
+
+Proyecto con API y persistencia SQLite.
+
+## Evidencia observada
+
+Se implementaron operaciones CRUD persistentes:
+
+- GET de colección;
+- GET por identificador;
+- POST;
+- PUT;
+- DELETE.
+
+También se trabajó con:
+
+- SQLite;
+- commits;
+- conversión entre filas y objetos;
+- validación;
+- errores HTTP;
+- Pydantic;
+- separación entre acceso a datos y endpoints.
+
+## Carencias detectadas
+
+- El proyecto demuestra experiencia funcional, no dominio formal de bases de datos.
+- Falta mayor profundidad en SQL, modelado relacional y transacciones.
+- Falta separar claramente conocimiento de FastAPI de fundamentos generales de backend.
+
+## Impacto académico
+
+Apoya:
+
+- C5 nivel 2.
+- C6 nivel 2.
+- C9 nivel 2.
+
+---
+
+# E-008 — Experiencia previa: comunicación frontend–API
+
+**Fecha:** 2026-08-04  
+**Competencias relacionadas:** C6, C9
+
+## Contexto
+
+Miniaplicación con FastAPI, HTML y JavaScript.
+
+## Evidencia observada
+
+Comprensión funcional de:
+
+- GET;
+- POST;
+- JSON;
+- `fetch()`;
+- Promise;
+- `async/await`;
+- `Response`;
+- `respuesta.ok`;
+- `respuesta.status`;
+- `respuesta.json()`;
+- `JSON.stringify()`;
+- DOM;
+- Pydantic;
+- errores 404;
+- errores 422;
+- errores de conexión.
+
+También se distinguió correctamente entre:
+
+- objeto JavaScript;
+- texto JSON;
+- diccionario Python;
+- modelo Pydantic.
+
+## Carencias detectadas
+
+- HTTP todavía necesita formalización conceptual.
+- Falta profundizar en diseño de APIs y contratos.
+- La experiencia frontend es suficiente como base, pero no constituye dominio.
+
+## Impacto académico
+
+Apoya C6 nivel 2.
+
+---
+
+# E-009 — Experiencia previa: repositorios y persistencia desacoplada
+
+**Fecha:** 2026-07-30  
+**Competencias relacionadas:** C3, C5
+
+## Contexto
+
+Proyecto de clínica con contrato abstracto para repositorios y dos implementaciones: memoria y SQLite.
+
+## Evidencia observada
+
+Se trabajó con:
+
+- abstracción de repositorios;
+- implementación en memoria;
+- implementación SQLite;
+- casos de uso dependientes de contrato;
+- persistencia;
+- actualización;
+- eliminación;
+- reconstrucción de entidades desde filas;
+- validación manual de persistencia tras reinicio.
+
+Se comprendió la dirección de dependencias:
+
+- composición en el punto de entrada;
+- casos de uso dependientes de una abstracción;
+- infraestructura concreta fuera del núcleo de aplicación.
+
+## Carencias detectadas
+
+- Falta consolidar cuándo estas abstracciones son necesarias y cuándo serían sobreingeniería.
+- Falta mayor formalización de dependency inversion y diseño modular.
+
+## Impacto académico
+
+Apoya:
+
+- C3 nivel 2.
+- C5 nivel 2.
+
+---
+
+# E-010 — Experiencia previa: hashing y autenticación inicial
+
+**Fecha:** 2026-08  
+**Competencias relacionadas:** C6
+
+## Contexto
+
+Inicio de trabajo con identidad, usuarios y almacenamiento seguro de contraseñas.
+
+## Evidencia observada
+
+Se trabajó con:
+
+- entidad Usuario;
+- email;
+- password hash;
+- roles;
+- repositorio de usuarios;
+- búsqueda por email;
+- hashing con Argon2 mediante `pwdlib`.
+
+Se comprendió que la contraseña original no debe persistirse.
+
+## Carencias detectadas
+
+- Autenticación todavía incompleta.
+- Autorización pendiente de consolidación.
+- Seguridad web general todavía en fase inicial.
+
+## Impacto académico
+
+No aumenta C6 por sí sola, pero demuestra una base práctica útil para Etapa 4.
+
+---
+
+# E-011 — Experiencia previa: herramientas de datos con pandas
+
+**Fecha:** 2026-07  
+**Competencias relacionadas:** C1, C5, C9
+
+## Contexto
+
+Desarrollo de pequeñas herramientas de análisis de CSV y Excel.
+
+## Evidencia observada
+
+Se trabajó con:
+
+- lectura de CSV;
+- lectura de Excel;
+- pandas;
+- análisis de vacíos;
+- duplicados;
+- generación de reportes;
+- JSON;
+- CSV;
+- separación entre lógica reutilizable y orquestación;
+- manejo de errores;
+- README;
+- Git.
+
+## Carencias detectadas
+
+- Este trabajo no sustituye formación formal en datos relacionales.
+- Pandas se considera una herramienta complementaria, no una especialización principal.
+
+## Impacto académico
+
+Apoya experiencia general de construcción y entrega de pequeñas herramientas.
+
+---
+
+# E-012 — Decisión de cierre del diagnóstico
+
+**Fecha:** 2026-09-30  
+**Competencias relacionadas:** todas
+
+## Contexto
+
+Se decidió no continuar midiendo exhaustivamente SQL, HTTP, Git, terminal, documentación y otras áreas dentro de la Etapa 0.
+
+## Decisión
+
+Se asume explícitamente que existen carencias relevantes en:
+
+- testing;
+- APIs;
+- bases de datos;
+- typing;
+- complejidad;
+- invariantes;
+- sistemas;
+- producción;
+- autonomía profesional.
+
+El estudiante dispone de nociones y experiencia previa en varias de estas áreas, pero no se considerarán dominadas.
+
+## Consecuencia académica
+
+El nuevo currículo deberá:
+
+- avanzar más rápido cuando exista evidencia de familiaridad real;
+- profundizar cuando aparezcan lagunas;
+- no asumir dominio por exposición previa;
+- detectar y corregir carencias durante la ejecución normal del programa.
+
+Esta decisión cierra formalmente la Etapa 0.
+
+---
+
+# Criterio para nuevas evidencias
+
+Una nueva evidencia debe registrar, como mínimo:
+
+- identificador;
+- fecha;
+- contexto;
+- competencias relacionadas;
+- comportamiento demostrado;
+- carencias detectadas si existen;
+- impacto académico.
+
+No registrar como evidencia:
+
+- cada ejercicio pequeño;
+- cada sesión;
+- cada conversación;
+- cada commit;
+- cada respuesta correcta aislada.
+
+El objetivo es mantener trazabilidad sin generar burocracia.
