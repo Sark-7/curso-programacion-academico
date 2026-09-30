@@ -114,8 +114,16 @@ Bloques ya trabajados:
 - scope;
 - LEGB;
 - `global`;
-- `nonlocal`.
+- `nonlocal`;
+- call stack;
+- frames de ejecución;
+- llamadas anidadas;
+- parámetros y valores de retorno;
+- recursión básica y desenrollado de la pila;
+- efectos secundarios;
+- mutación de argumentos frente a reasignación local;
+- introducción a funciones puras.
 
 Próximo punto:
 
-**Call stack y ejecución de funciones.**
+**Estado local vs estado global, especialmente cómo el comportamiento de una función puede depender de estado externo.**
