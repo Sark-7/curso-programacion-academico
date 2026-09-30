@@ -123,7 +123,15 @@ Bloques ya trabajados:
 - efectos secundarios;
 - mutación de argumentos frente a reasignación local;
 - introducción a funciones puras.
+- estado local vs estado global;
+- dependencias explícitas e implícitas;
+- estado compartido;
+- funciones puras;
+- cambio de estado mediante reasignación;
+- excepciones y propagación por el call stack;
+- `try`, `except`, `else` y `finally`;
+- `raise` y relanzado de excepciones.
 
 Próximo punto:
 
-**Estado local vs estado global, especialmente cómo el comportamiento de una función puede depender de estado externo.**
+**Captura de excepciones en el nivel adecuado y continuación del flujo de ejecución.**
