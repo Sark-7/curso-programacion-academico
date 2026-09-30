@@ -1398,13 +1398,3 @@ Principio:
 Los contenidos familiares podrán recorrerse más rápido si existe evidencia de dominio.
 
 Los contenidos débiles se trabajarán con mayor profundidad.
-
----
-
-# 25. Estado académico actual
-
-**Etapa 0 — Diagnóstico y Rebase:** COMPLETADA
-
-**Etapa actual:** Etapa 1 — Fundamentos de programación y Computer Science
-
-El estado operativo detallado se mantiene en `estado/ESTADO_ACTUAL.md`.

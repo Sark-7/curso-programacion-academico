@@ -51,10 +51,3 @@ El estado operativo indica qué se está haciendo ahora.
 Las evaluaciones y evidencias justifican los cambios académicos.
 
 Git conserva la trazabilidad de todo el sistema.
-
-## Estado actual
-
-- Etapa 0 — Diagnóstico y Rebase: COMPLETADA.
-- Currículo Maestro v1.0: DEFINIDO.
-- Sistema académico persistente v1.0: INICIALIZADO.
-- Etapa actual: Etapa 1 — Fundamentos de programación y Computer Science.
