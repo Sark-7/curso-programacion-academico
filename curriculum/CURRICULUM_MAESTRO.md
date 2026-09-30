@@ -1405,6 +1405,6 @@ Los contenidos débiles se trabajarán con mayor profundidad.
 
 **Etapa 0 — Diagnóstico y Rebase:** COMPLETADA
 
-**Siguiente etapa:** Etapa 1 — Fundamentos de programación y Computer Science
+**Etapa actual:** Etapa 1 — Fundamentos de programación y Computer Science
 
-Antes del inicio formal de la Etapa 1 se completa la inicialización del sistema académico persistente basado en Markdown + Git.
+El estado operativo detallado se mantiene en `estado/ESTADO_ACTUAL.md`.

@@ -8,7 +8,7 @@
 
 **Etapa 1 — Fundamentos de programación y Computer Science**
 
-**Estado:** LISTA PARA INICIO
+**Estado:** EN CURSO
 
 ---
 
