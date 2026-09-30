@@ -99,6 +99,23 @@ Los contenidos débiles se trabajarán con mayor profundidad.
 
 ## Punto exacto de reanudación
 
-Abrir formalmente:
+Etapa 1 → Unidad 1: modelo de ejecución, estado y referencias.
 
-**Etapa 1 → Unidad 1: modelo de ejecución, estado y referencias.**
+Bloques ya trabajados:
+
+- referencias a objetos;
+- mutabilidad y reasignación;
+- identidad vs igualdad;
+- shallow copy;
+- paso de argumentos;
+- objetos mutables e inmutables;
+- comportamiento de `+=`;
+- tuplas con objetos mutables;
+- scope;
+- LEGB;
+- `global`;
+- `nonlocal`.
+
+Próximo punto:
+
+**Call stack y ejecución de funciones.**
