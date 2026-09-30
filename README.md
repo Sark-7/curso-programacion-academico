@@ -56,5 +56,5 @@ Git conserva la trazabilidad de todo el sistema.
 
 - Etapa 0 — Diagnóstico y Rebase: COMPLETADA.
 - Currículo Maestro v1.0: DEFINIDO.
-- Sistema académico persistente: EN INICIALIZACIÓN.
-- Siguiente etapa: Etapa 1 — Fundamentos de programación y Computer Science.
+- Sistema académico persistente v1.0: INICIALIZADO.
+- Etapa actual: Etapa 1 — Fundamentos de programación y Computer Science.
