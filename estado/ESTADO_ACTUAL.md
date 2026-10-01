@@ -131,7 +131,13 @@ Bloques ya trabajados:
 - excepciones y propagación por el call stack;
 - `try`, `except`, `else` y `finally`;
 - `raise` y relanzado de excepciones.
+- captura de excepciones en el nivel adecuado;
+- manejo de excepciones en capas superiores;
+- propagación tras no capturar;
+- relanzado con `raise`;
+- transformación de errores para añadir contexto;
+- continuación del flujo tras una excepción manejada.
 
 Próximo punto:
 
-**Captura de excepciones en el nivel adecuado y continuación del flujo de ejecución.**
+**Distinguir entre manejar, transformar y relanzar excepciones, y cerrar el bloque de excepciones antes de pasar a gestión de recursos.**
