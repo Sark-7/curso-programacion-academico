@@ -1,6 +1,6 @@
 # Estado actual
 
-**Última actualización:** 2026-09-30
+**Última actualización:** 2026-10-07
 
 ---
 
@@ -99,45 +99,87 @@ Los contenidos débiles se trabajarán con mayor profundidad.
 
 ## Punto exacto de reanudación
 
-Etapa 1 → Unidad 1: modelo de ejecución, estado y referencias.
+Etapa 1 → Unidad 2: tipos y contratos (`E01U02`).
 
-Bloques ya trabajados:
+### Unidad anterior
 
-- referencias a objetos;
+**E01U01 — Modelo de ejecución, estado y referencias: CERRADA.**
+
+Se trabajaron:
+
+- variables y referencias a objetos;
 - mutabilidad y reasignación;
 - identidad vs igualdad;
 - shallow copy;
 - paso de argumentos;
-- objetos mutables e inmutables;
+- mutables e inmutables;
 - comportamiento de `+=`;
 - tuplas con objetos mutables;
-- scope;
-- LEGB;
-- `global`;
-- `nonlocal`;
-- call stack;
-- frames de ejecución;
+- scope y LEGB;
+- `global` y `nonlocal`;
+- call stack y frames de ejecución;
 - llamadas anidadas;
 - parámetros y valores de retorno;
 - recursión básica y desenrollado de la pila;
 - efectos secundarios;
 - mutación de argumentos frente a reasignación local;
-- introducción a funciones puras.
-- estado local vs estado global;
+- estado local y global;
 - dependencias explícitas e implícitas;
 - estado compartido;
 - funciones puras;
-- cambio de estado mediante reasignación;
 - excepciones y propagación por el call stack;
 - `try`, `except`, `else` y `finally`;
-- `raise` y relanzado de excepciones.
-- captura de excepciones en el nivel adecuado;
-- manejo de excepciones en capas superiores;
-- propagación tras no capturar;
-- relanzado con `raise`;
-- transformación de errores para añadir contexto;
-- continuación del flujo tras una excepción manejada.
+- `raise`;
+- relanzado;
+- captura en el nivel adecuado;
+- transformación de errores;
+- continuación del flujo tras una excepción manejada;
+- gestión de recursos;
+- `open` / `close`;
+- liberación de recursos mediante `finally`;
+- `with`;
+- context managers.
 
-Próximo punto:
+### Unidad actual
 
-**Distinguir entre manejar, transformar y relanzar excepciones, y cerrar el bloque de excepciones antes de pasar a gestión de recursos.**
+**E01U02 — Tipos y contratos: EN CURSO.**
+
+Bloques trabajados:
+
+- modelo de tipos en Python;
+- el tipo pertenece al objeto y no al nombre/variable;
+- tipado dinámico;
+- tipos fundamentales: `int`, `float`, `bool`, `str` y `NoneType`;
+- diferencia entre igualdad de valores y tipo;
+- diferencia conceptual entre `type()` e `isinstance()`;
+- relación particular entre `bool` e `int`;
+- `None` como objeto y como posible resultado normal;
+- diferencia inicial entre ausencia de resultado mediante `None` y señalización mediante excepciones;
+- introducción conceptual a la relación entre `None` y contratos de funciones.
+
+Comprensión observada:
+
+- distingue correctamente referencia, objeto, valor y tipo;
+- comprende que una reasignación no modifica el tipo del objeto anterior;
+- distingue igualdad de valores de igualdad de tipos;
+- comprende a nivel inicial `type()` frente a `isinstance()`;
+- comprende que `None` tiene tipo propio;
+- empieza a distinguir cuándo `None` pertenece al resultado normal de una operación y cuándo una excepción expresa mejor un incumplimiento.
+
+Punto a reforzar:
+
+- evitar expresar que una variable «tiene» o «cambia de» tipo; mantener el modelo preciso de nombre que referencia objetos tipados;
+- consolidar el criterio para decidir entre `None` y excepciones según el contrato de la operación.
+
+### Próximo punto
+
+**Entrar en typing y type hints en Python, comenzando por qué expresa una anotación de tipo y, especialmente, qué NO garantiza Python en runtime.**
+
+Después se conectará con:
+
+- `str | None` / `Optional`;
+- contratos de funciones;
+- precondiciones;
+- postcondiciones;
+- invariantes;
+- validación.
