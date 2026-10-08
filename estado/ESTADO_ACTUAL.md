@@ -1,6 +1,6 @@
 # Estado actual
 
-**Última actualización:** 2026-10-07
+**Última actualización:** 2026-10-08
 
 ---
 
@@ -156,6 +156,18 @@ Bloques trabajados:
 - `None` como objeto y como posible resultado normal;
 - diferencia inicial entre ausencia de resultado mediante `None` y señalización mediante excepciones;
 - introducción conceptual a la relación entre `None` y contratos de funciones.
+- typing y type hints;
+- diferencia entre anotación de tipo y validación en runtime;
+- anotaciones de parámetros y retorno;
+- `str | None` y `Optional`;
+- diferencia entre parámetro opcional y valor que puede ser `None`;
+- typing de colecciones: `list`, `dict`, `tuple` y `set`;
+- lectura de tipos anidados;
+- `tuple[int, ...]`;
+- contratos basados en capacidades: `Iterable`, `Sequence`, `MutableSequence` y `Sized`;
+- introducción a precondiciones;
+- introducción a postcondiciones;
+- introducción a invariantes.
 
 Comprensión observada:
 
@@ -173,13 +185,18 @@ Punto a reforzar:
 
 ### Próximo punto
 
-**Entrar en typing y type hints en Python, comenzando por qué expresa una anotación de tipo y, especialmente, qué NO garantiza Python en runtime.**
+**Continuar con validación explícita de precondiciones en runtime y conectar validación, postcondiciones e invariantes con funciones reales.**
 
-Después se conectará con:
+Punto exacto de reanudación:
 
-- `str | None` / `Optional`;
-- contratos de funciones;
-- precondiciones;
-- postcondiciones;
-- invariantes;
-- validación.
+Analizar esta función:
+
+```python
+def retirar(saldo: float, cantidad: float) -> float:
+    if cantidad <= 0:
+        raise ValueError("La cantidad debe ser positiva")
+
+    if cantidad > saldo:
+        raise ValueError("Saldo insuficiente")
+
+    return saldo - cantidad
