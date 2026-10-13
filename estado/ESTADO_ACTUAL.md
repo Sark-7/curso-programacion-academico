@@ -154,8 +154,8 @@ Bloques trabajados:
 - diferencia conceptual entre `type()` e `isinstance()`;
 - relación particular entre `bool` e `int`;
 - `None` como objeto y como posible resultado normal;
-- diferencia inicial entre ausencia de resultado mediante `None` y señalización mediante excepciones;
-- introducción conceptual a la relación entre `None` y contratos de funciones.
+- diferencia entre ausencia de resultado mediante `None` y señalización mediante excepciones;
+- relación entre `None` y contratos de funciones;
 - typing y type hints;
 - diferencia entre anotación de tipo y validación en runtime;
 - anotaciones de parámetros y retorno;
@@ -165,31 +165,70 @@ Bloques trabajados:
 - lectura de tipos anidados;
 - `tuple[int, ...]`;
 - contratos basados en capacidades: `Iterable`, `Sequence`, `MutableSequence` y `Sized`;
-- introducción a precondiciones;
-- introducción a postcondiciones;
-- introducción a invariantes.
+- precondiciones;
+- postcondiciones;
+- invariantes;
+- diferencia entre una condición inválida comprobada en un `if` y la precondición positiva que expresa el contrato;
+- formulación de postcondiciones fuertes que describen el efecto exacto de una operación;
+- invariantes como propiedades que deben mantenerse durante toda la vida válida de un objeto;
+- invariantes que relacionan varias propiedades de un mismo objeto;
+- derivación de precondiciones a partir de invariantes;
+- validación antes de modificar estado;
+- riesgo de dejar un objeto en estado parcial o inválido si se modifica antes de validar;
+- principio de validar antes de mutar cuando sea posible;
+- preservación de invariantes incluso cuando una operación falla;
+- responsabilidad del constructor de impedir la creación de objetos en estados inválidos;
+- responsabilidad de los métodos de preservar los invariantes establecidos por el objeto;
+- diferencia entre contrato específico de un método y contrato global del objeto;
+- diseño de operaciones que modifican estado a partir de precondiciones, postcondiciones e invariantes;
+- validación explícita de precondiciones mediante excepciones;
+- diferencia entre problemas de tipo, problemas de formato de entrada y violaciones de reglas de negocio;
+- separación entre conversión de datos externos y validación de reglas del dominio;
+- validación en límites externos como formularios, APIs o archivos;
+- validación de reglas de negocio dentro de la lógica de dominio;
+- criterio de evitar validaciones redundantes cuando una capa anterior ya garantiza una condición, salvo que el contexto justifique una defensa adicional;
+- diferencia entre anotación, conversión y validación;
+- `isinstance()` como herramienta de comprobación de tipos en runtime;
+- particularidad de `bool` como subtipo de `int` y necesidad de tenerlo en cuenta cuando se validan valores numéricos.
 
 Comprensión observada:
 
 - distingue correctamente referencia, objeto, valor y tipo;
 - comprende que una reasignación no modifica el tipo del objeto anterior;
 - distingue igualdad de valores de igualdad de tipos;
-- comprende a nivel inicial `type()` frente a `isinstance()`;
+- comprende `type()` frente a `isinstance()`;
 - comprende que `None` tiene tipo propio;
-- empieza a distinguir cuándo `None` pertenece al resultado normal de una operación y cuándo una excepción expresa mejor un incumplimiento.
+- distingue cuándo `None` pertenece al resultado normal de una operación y cuándo una excepción expresa mejor un incumplimiento;
+- comprende que los type hints no fuerzan tipos en runtime;
+- distingue anotación de tipo, conversión y validación efectiva;
+- comprende que un tipo correcto no implica que el valor sea válido para el dominio;
+- identifica correctamente precondiciones, postcondiciones e invariantes en operaciones sencillas;
+- formula postcondiciones fuertes usando el estado anterior y el estado resultante;
+- comprende que una operación fallida no debe dejar el objeto modificado parcialmente;
+- comprende que el constructor debe establecer un estado inicial válido;
+- deriva precondiciones a partir de invariantes en distintos dominios;
+- distingue validaciones de formato o conversión de las reglas propias del dominio;
+- identifica correctamente qué validaciones corresponden a una capa externa y cuáles corresponden a la lógica de negocio.
 
-Punto a reforzar:
+Puntos a reforzar:
 
-- evitar expresar que una variable «tiene» o «cambia de» tipo; mantener el modelo preciso de nombre que referencia objetos tipados;
-- consolidar el criterio para decidir entre `None` y excepciones según el contrato de la operación.
+- mantener el modelo preciso de que el tipo pertenece al objeto y no al nombre;
+- seguir consolidando la diferencia entre anotación, conversión y validación para evitar confusiones de escritura;
+- mantener precisión al expresar precondiciones como condiciones válidas, aunque el código compruebe normalmente el caso inválido;
+- cuidar los operadores de frontera (`<` frente a `<=`, `>` frente a `>=`) según si el valor límite debe estar permitido;
+- seguir practicando la separación de responsabilidades entre límites externos y dominio.
 
 ### Próximo punto
 
-**Continuar con postcondiciones e invariantes en operaciones que modifican estado.**
+**Continuar E01U02 desde validación.**
 
 Punto exacto de reanudación:
 
-Partir del objeto conceptual `Cuenta`, con invariante:
+Consolidar la diferencia entre:
 
-```text
-saldo >= 0
+```python
+edad: int                   # anotación
+edad = int(texto)           # conversión
+
+if edad < 0 or edad > 130:  # validación de regla de negocio
+    raise ValueError
