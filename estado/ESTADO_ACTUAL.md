@@ -1,6 +1,6 @@
 # Estado actual
 
-**Última actualización:** 2026-10-08
+**Última actualización:** 2026-10-13
 
 ---
 
@@ -185,18 +185,11 @@ Punto a reforzar:
 
 ### Próximo punto
 
-**Continuar con validación explícita de precondiciones en runtime y conectar validación, postcondiciones e invariantes con funciones reales.**
+**Continuar con postcondiciones e invariantes en operaciones que modifican estado.**
 
 Punto exacto de reanudación:
 
-Analizar esta función:
+Partir del objeto conceptual `Cuenta`, con invariante:
 
-```python
-def retirar(saldo: float, cantidad: float) -> float:
-    if cantidad <= 0:
-        raise ValueError("La cantidad debe ser positiva")
-
-    if cantidad > saldo:
-        raise ValueError("Saldo insuficiente")
-
-    return saldo - cantidad
+```text
+saldo >= 0
