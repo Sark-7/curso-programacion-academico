@@ -1,6 +1,6 @@
 # Estado actual
 
-**Última actualización:** 2026-10-13
+**Última actualización:** 2026-11-11
 
 ---
 
@@ -99,7 +99,7 @@ Los contenidos débiles se trabajarán con mayor profundidad.
 
 ## Punto exacto de reanudación
 
-Etapa 1 → Unidad 2: tipos y contratos (`E01U02`).
+Etapa 1 → Unidad 3: funciones y descomposición (`E01U03`).
 
 ### Unidad anterior
 
@@ -142,7 +142,7 @@ Se trabajaron:
 
 ### Unidad actual
 
-**E01U02 — Tipos y contratos: EN CURSO.**
+**E01U02 — Tipos y contratos: CERRADA.**
 
 Bloques trabajados:
 
@@ -190,6 +190,16 @@ Bloques trabajados:
 - diferencia entre anotación, conversión y validación;
 - `isinstance()` como herramienta de comprobación de tipos en runtime;
 - particularidad de `bool` como subtipo de `int` y necesidad de tenerlo en cuenta cuando se validan valores numéricos.
+- validación estructural, validación de tipo y validación de reglas de negocio;
+- normalización de datos y diferencia frente a conversión y validación;
+- orden razonable de tratamiento de entrada: estructura, conversión/tipo, normalización cuando proceda y reglas de negocio;
+- criterio de no "corregir" silenciosamente valores inválidos cuando eso cambia su significado;
+- uso conceptual de `TypeError` para tipos incompatibles y `ValueError` para valores inválidos;
+- principio de *fail fast*;
+- uso de *guard clauses* para cortar pronto casos inválidos y simplificar el flujo válido;
+- diferencia entre contrato declarado/documentado y contrato realmente comprobado en runtime;
+- diferencia entre `isinstance()` y `type(x) is ...` cuando importa aceptar familias de tipos o exigir el tipo exacto;
+- coherencia entre firma, documentación y comportamiento efectivo de una función.
 
 Comprensión observada:
 
@@ -209,6 +219,11 @@ Comprensión observada:
 - deriva precondiciones a partir de invariantes en distintos dominios;
 - distingue validaciones de formato o conversión de las reglas propias del dominio;
 - identifica correctamente qué validaciones corresponden a una capa externa y cuáles corresponden a la lógica de negocio.
+- distingue normalización, conversión, validación estructural, validación de tipo y validación de negocio;
+- comprende el uso de *guard clauses* y *fail fast*;
+- comprende que documentar o anotar un contrato no implica hacerlo cumplir en runtime;
+- distingue `TypeError` y `ValueError` a nivel conceptual;
+- comprende la necesidad de mantener coherentes firma, documentación y comportamiento real.
 
 Puntos a reforzar:
 
@@ -220,15 +235,12 @@ Puntos a reforzar:
 
 ### Próximo punto
 
-**Continuar E01U02 desde validación.**
+**Iniciar E01U03 — Funciones y descomposición.**
 
 Punto exacto de reanudación:
 
-Consolidar la diferencia entre:
+Introducir cohesión y responsabilidad de funciones a partir de la pregunta central:
 
-```python
-edad: int                   # anotación
-edad = int(texto)           # conversión
+> ¿Dónde debería vivir esta responsabilidad?
 
-if edad < 0 or edad > 130:  # validación de regla de negocio
-    raise ValueError
+Primer caso previsto: analizar una función `calcular_total_pedido(...)` que mezcla cálculo, persistencia y envío de email, y decidir qué responsabilidades deben permanecer juntas y cuáles separarse.
