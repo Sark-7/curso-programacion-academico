@@ -235,12 +235,22 @@ Puntos a reforzar:
 
 ### Próximo punto
 
-**Iniciar E01U03 — Funciones y descomposición.**
+**Continuar E01U03 — Funciones y descomposición (EN CURSO).**
 
-Punto exacto de reanudación:
+Progreso conceptual trabajado después del cierre de E01U02:
 
-Introducir cohesión y responsabilidad de funciones a partir de la pregunta central:
+- responsabilidad y cohesión: separar cálculo de persistencia y notificación, sin fragmentar funciones de manera artificial;
+- descomposición en funciones especializadas y composición mediante funciones de orquestación;
+- distinción entre funciones de trabajo específico y funciones que coordinan casos de uso;
+- funciones puras frente a operaciones con efectos externos, y aislamiento razonable de efectos;
+- diseño conceptual del caso de uso de compra: crear pedido, calcular subtotal y total, persistir, notificar y orquestar;
+- niveles de abstracción: expresar el «qué» en niveles superiores y el «cómo» en funciones específicas;
+- dependencias explícitas (parámetros) e implícitas (estado externo), con implicaciones para pruebas y reutilización;
+- reutilización basada en responsabilidades comunes, evitando abstracción prematura;
+- cohesión y acoplamiento: dependencia de contratos frente a implementaciones concretas (ejemplo: SQLite y repositorios).
 
-> ¿Dónde debería vivir esta responsabilidad?
+Comprensión observada: identifica correctamente orquestación, posibles funciones puras, efectos, dependencias explícitas y abstracciones justificadas. La evaluación integrada aún está pendiente; **E01U03 no está cerrada**.
 
-Primer caso previsto: analizar una función `calcular_total_pedido(...)` que mezcla cálculo, persistencia y envío de email, y decidir qué responsabilidades deben permanecer juntas y cuáles separarse.
+Punto exacto de reanudación: analizar una función `gestionar_compra(...)` que valida, calcula, abre SQLite, persiste, genera PDF, envía email e imprime logs. Identificar problemas y proponer reparto de responsabilidades aplicando cohesión, acoplamiento, separación de efectos y orquestación.
+
+No avanzar a E01U04 sin aviso explícito y cierre académico de E01U03.
