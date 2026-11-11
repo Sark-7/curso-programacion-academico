@@ -233,24 +233,18 @@ Puntos a reforzar:
 - cuidar los operadores de frontera (`<` frente a `<=`, `>` frente a `>=`) según si el valor límite debe estar permitido;
 - seguir practicando la separación de responsabilidades entre límites externos y dominio.
 
+### Cierre de E01U03 — Funciones y descomposición
+
+**Estado: CERRADA — 2026-11-11.**
+
+Se evaluó un caso integrado de compra (validación, cálculo, persistencia, PDF, correo y logs) y se distinguió entre implementar operaciones y coordinarlas. El estudiante identificó que una función de orquestación puede delegar también la validación y los cálculos, y justificó la extracción de una regla compartida `calcular_total()`.
+
+En un fallo de correo posterior a la confirmación de una compra, distinguió correctamente el éxito del proceso de negocio del fallo de notificación; atribuyó al orquestador las decisiones del flujo y a la operación de correo los detalles de envío.
+
+Evaluación final autónoma: diseñó `registro_usuario()` como orquestadora y funciones para comprobar email, generar hash, guardar usuario y enviar bienvenida. Justificó la posible separación de validación de formato y consulta de existencia del email, así como el orden de comprobación para evitar consultas innecesarias. Se corrigió el matiz de que la decisión de separar no depende solamente del tamaño del proyecto, sino de responsabilidades, dependencias y claridad.
+
+**Conclusión:** comprensión suficiente y criterio de diseño demostrado; no procede prolongar la unidad con ejercicios redundantes. No se registra evidencia de implementación nueva, porque la evaluación fue conceptual.
+
 ### Próximo punto
 
-**Continuar E01U03 — Funciones y descomposición (EN CURSO).**
-
-Progreso conceptual trabajado después del cierre de E01U02:
-
-- responsabilidad y cohesión: separar cálculo de persistencia y notificación, sin fragmentar funciones de manera artificial;
-- descomposición en funciones especializadas y composición mediante funciones de orquestación;
-- distinción entre funciones de trabajo específico y funciones que coordinan casos de uso;
-- funciones puras frente a operaciones con efectos externos, y aislamiento razonable de efectos;
-- diseño conceptual del caso de uso de compra: crear pedido, calcular subtotal y total, persistir, notificar y orquestar;
-- niveles de abstracción: expresar el «qué» en niveles superiores y el «cómo» en funciones específicas;
-- dependencias explícitas (parámetros) e implícitas (estado externo), con implicaciones para pruebas y reutilización;
-- reutilización basada en responsabilidades comunes, evitando abstracción prematura;
-- cohesión y acoplamiento: dependencia de contratos frente a implementaciones concretas (ejemplo: SQLite y repositorios).
-
-Comprensión observada: identifica correctamente orquestación, posibles funciones puras, efectos, dependencias explícitas y abstracciones justificadas. La evaluación integrada aún está pendiente; **E01U03 no está cerrada**.
-
-Punto exacto de reanudación: analizar una función `gestionar_compra(...)` que valida, calcula, abre SQLite, persiste, genera PDF, envía email e imprime logs. Identificar problemas y proponer reparto de responsabilidades aplicando cohesión, acoplamiento, separación de efectos y orquestación.
-
-No avanzar a E01U04 sin aviso explícito y cierre académico de E01U03.
+**Iniciar E01U04 — Estructuras de datos, en un chat nuevo**, avisando previamente al estudiante. Referencia curricular: sección 5.4 de `curriculum/CURRICULUM_MAESTRO.md`. No rediseñar el currículo; ritmo adaptativo basado en evidencia. Comenzar con breve diagnóstico aplicado de selección de estructuras según operaciones y costes, sin repetir conocimientos ya demostrados.
