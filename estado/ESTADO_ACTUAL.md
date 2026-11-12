@@ -1,6 +1,6 @@
 # Estado actual
 
-**Última actualización:** 2026-11-11
+**Última actualización:** 2026-11-13
 
 ---
 
@@ -99,7 +99,7 @@ Los contenidos débiles se trabajarán con mayor profundidad.
 
 ## Punto exacto de reanudación
 
-Etapa 1 → Unidad 3: funciones y descomposición (`E01U03`).
+Etapa 1 → Unidad 5: complejidad algorítmica (`E01U05`), pendiente de iniciar. E01U04 está cerrada.
 
 ### Unidad anterior
 
@@ -140,7 +140,7 @@ Se trabajaron:
 - `with`;
 - context managers.
 
-### Unidad actual
+### Registro histórico — E01U02
 
 **E01U02 — Tipos y contratos: CERRADA.**
 
@@ -245,6 +245,29 @@ Evaluación final autónoma: diseñó `registro_usuario()` como orquestadora y f
 
 **Conclusión:** comprensión suficiente y criterio de diseño demostrado; no procede prolongar la unidad con ejercicios redundantes. No se registra evidencia de implementación nueva, porque la evaluación fue conceptual.
 
+### Cierre de E01U04 — Estructuras de datos
+
+**Estado: CERRADA — 2026-11-13.**
+
+Contenidos trabajados:
+
+- listas: orden, acceso indexado, mutación, inserción y eliminación, referencias y copia superficial;
+- tuplas: inmutabilidad y combinación con listas;
+- conjuntos: unicidad, pertenencia, unión, intersección, diferencia y subconjuntos;
+- diccionarios: consulta por clave, actualización, `get()`, `items()` y criterios de elección;
+- pilas LIFO con `list` y colas FIFO con `collections.deque`;
+- listas enlazadas simples: nodos, referencias, recorrido e inserción/eliminación conceptual;
+- árboles: jerarquía y recorridos DFS/BFS;
+- grafos: conexiones dirigidas/no dirigidas, listas de adyacencia y caminos mínimos en grafos sin pesos.
+
+Práctica integradora: diseñó un gestor de tareas con `dict` para consulta por ID y dos `deque` para atender primero la prioridad alta y conservar FIFO dentro de cada prioridad. Implementó `registrar_tarea()` y `atender_tarea()`, corrigió errores puntuales con retroalimentación y comprobó mediante ejecución el orden 102 → 103 → 101, dejando vacías todas las estructuras.
+
+**Comprensión observada:** selecciona y combina estructuras según las operaciones necesarias; reconoce costes básicos de accesos y desplazamientos; utiliza LIFO/FIFO; razona sobre enlaces entre nodos y sobre recorridos y conexiones elementales.
+
+**Límites y refuerzo futuro:** práctica acompañada, no evaluación cerrada sin IA; árboles y grafos a nivel introductorio; profundizar en análisis sistemático de complejidad, costes y justificación técnica en E01U05. Evidencia asociada: `expediente/EVIDENCIAS.md`, E-013. El código de la práctica se ejecutó fuera del repositorio y no se archivó como ejercicio independiente.
+
+**Conclusión:** objetivos esenciales de E01U04 suficientemente consolidados; no procede añadir ejercicios redundantes. El currículo maestro no requiere cambios.
+
 ### Próximo punto
 
-**Iniciar E01U04 — Estructuras de datos, en un chat nuevo**, avisando previamente al estudiante. Referencia curricular: sección 5.4 de `curriculum/CURRICULUM_MAESTRO.md`. No rediseñar el currículo; ritmo adaptativo basado en evidencia. Comenzar con breve diagnóstico aplicado de selección de estructuras según operaciones y costes, sin repetir conocimientos ya demostrados.
+**E01U05 — Complejidad algorítmica: PENDIENTE DE INICIAR.** Abrir un chat nuevo con el traspaso académico cuando el estudiante lo decida. Consultar la sección correspondiente de `curriculum/CURRICULUM_MAESTRO.md` antes de empezar. Mantener el currículo estable, diagnosticar conocimientos previos y profundizar en el análisis de costes sin asumir dominio por haber utilizado informalmente O(1) y O(n) en E01U04.
