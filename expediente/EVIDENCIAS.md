@@ -447,6 +447,37 @@ Esta decisión cierra formalmente la Etapa 0.
 
 ---
 
+# E-013 — E01U04: aplicación integrada de estructuras de datos
+
+**Fecha:** 2026-11-13  
+**Competencias relacionadas:** C1, C2, C3, C4
+
+## Contexto
+
+Práctica integradora guiada al cierre de E01U04: diseño e implementación en Python de un gestor de tareas con identificadores únicos, prioridades alta/baja y atención FIFO dentro de cada prioridad. Se trabajó en conversación con retroalimentación y una prueba ejecutada por el estudiante fuera del repositorio académico; no fue una evaluación cerrada sin ayuda.
+
+## Evidencia observada
+
+- Tras revisar los requisitos, eligió un diccionario para recuperar tareas por identificador y dos colas `deque` para el orden de atención por prioridad.
+- Propuso atender primero las tareas de prioridad alta y preservar FIFO dentro de cada prioridad; decidió almacenar solo identificadores en las colas, evitando duplicar los datos completos.
+- Implementó `registrar_tarea()` con rechazo de identificadores duplicados y prioridades inválidas, y `atender_tarea()` para extraer de la cola adecuada, eliminar del diccionario y devolver los datos de la tarea.
+- Tras correcciones, predijo el orden 102 → 103 → 101 y aportó resultados de ejecución coincidentes, con diccionario y colas vacíos al terminar.
+- En la unidad, justificó la elección de listas, tuplas, sets y diccionarios según operaciones; aplicó LIFO/FIFO; explicó referencias de listas enlazadas y resolvió ejercicios introductorios de árboles, grafos dirigidos y caminos mínimos.
+
+## Carencias detectadas
+
+- La elección inicial de lista de diccionarios no aprovechaba la búsqueda por ID; ajustó el diseño tras preguntar por el requisito de acceso directo.
+- En la primera implementación utilizó `is` para comparar cadenas y omitió el registro en el diccionario. Ambos problemas se corrigieron con retroalimentación.
+- En `atender_tarea()` utilizó inicialmente `tareas.pop("tarea_id")` en lugar de la variable sin comillas; se corrigió antes de la prueba.
+- El conocimiento de árboles y grafos es introductorio; la práctica no demuestra todavía autonomía completa en diseño algorítmico ni análisis sistemático de complejidad.
+- La ejecución se verificó mediante resultados proporcionados por el estudiante, sin código incorporado al repositorio.
+
+## Impacto académico
+
+Apoya el cierre de E01U04 por comprensión y aplicación funcional de estructuras de datos, con un grado de autonomía parcial y retroalimentación explícita. Aporta evidencia a C1, C2 y C3 y de corrección de errores a C4; no implica por sí sola promoción de nivel competencial. El estudio formal de costes queda para E01U05.
+
+---
+
 # Criterio para nuevas evidencias
 
 Una nueva evidencia debe registrar, como mínimo:
