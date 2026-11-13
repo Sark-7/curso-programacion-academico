@@ -1,6 +1,6 @@
 # Expediente de competencias
 
-**Última actualización:** 2026-09-30  
+**Última actualización:** 2026-11-13  
 **Estado:** línea base inicial tras Etapa 0
 
 ---
@@ -63,14 +63,14 @@ Debe demostrar de forma consistente capacidad para:
 - Capacidad para desarrollar soluciones propias.
 - Deducción autónoma de la idea de búsqueda binaria sin estudio formal previo.
 - Uso funcional de listas, diccionarios y sets.
+- E01U05: análisis de tiempo/espacio y selección consciente de estructuras, deduplicación y ordenación por inserción in-place (E-014).
 
 ## Carencias observadas
 
-- Falta formalizar la elección de estructuras según la operación dominante.
-- Falta conocimiento sistemático de complejidad temporal y espacial.
-- Falta trabajar invariantes algorítmicos.
-- Árboles, grafos, stacks y queues requieren formación estructurada.
-- Falta analizar sistemáticamente cómo escala una solución.
+- Elección de estructuras y complejidad ya practicadas en E01U04–E01U05, pero falta transferencia autónoma sostenida a algoritmos nuevos.
+- Falta trabajar invariantes algorítmicos y casos límite con mayor sistematicidad.
+- Árboles y grafos se han introducido conceptualmente; faltan aplicaciones más profundas.
+- Reforzar costes completos de operaciones auxiliares, análisis de dimensiones independientes y supuestos de coste promedio.
 
 ## Para alcanzar nivel 3
 
