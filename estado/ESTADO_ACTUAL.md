@@ -99,7 +99,7 @@ Los contenidos débiles se trabajarán con mayor profundidad.
 
 ## Punto exacto de reanudación
 
-Etapa 1 → Unidad 5: complejidad algorítmica (`E01U05`), pendiente de iniciar. E01U04 está cerrada.
+Etapa 1 → Unidad 6: algoritmos fundamentales (`E01U06`), pendiente de iniciar. E01U05 está cerrada.
 
 ### Unidad anterior
 
@@ -268,6 +268,20 @@ Práctica integradora: diseñó un gestor de tareas con `dict` para consulta por
 
 **Conclusión:** objetivos esenciales de E01U04 suficientemente consolidados; no procede añadir ejercicios redundantes. El currículo maestro no requiere cambios.
 
+### Cierre de E01U05 — Complejidad algorítmica
+
+**Estado: CERRADA — 2026-11-13.**
+
+Contenidos trabajados: costes temporal y espacial; O(1), O(log n), O(n), O(n log n), O(n²) y O(nm); mejor y peor caso; operaciones de listas, sets y diccionarios; costes ocultos; deduplicación; búsqueda binaria y necesidad de orden previo; combinaciones de bucles y trabajo interno variable; comparación de algoritmos con restricciones de memoria.
+
+Práctica significativa: diseñó y depuró una ordenación por inserción *in-place* con índices, inicialmente con `pop`/`insert`, y la mejoró con intercambios adyacentes O(1) y salida anticipada. Justificó la mejora del peor caso temporal de O(n³) en su variante original a O(n²), espacio O(1).
+
+Evaluación integradora conversacional de tres ejercicios: (1) agregación por diccionario y listas, tiempo esperado O(n), espacio O(n); (2) extracción de posiciones pares y ordenación, O(n log n) temporal y O(n) espacial; (3) coincidencias entre listas de tamaños n y m, planteamiento original O(nm) temporal y O(n) espacial, optimización mediante set. En el tercero omitió inicialmente O(m) de construcción del set y el espacio O(m) correspondiente, y después comprendió la diferencia entre tamaños independientes y constantes. Se corrigieron también interpretaciones apresuradas de bucles anidados y distinciones entre costes promedio y peor caso.
+
+**Comprensión observada:** análisis razonado de crecimiento, selección de estructuras, trade-offs tiempo/memoria, deduplicación preservando orden, corrección de código y transferencia de conceptos a situaciones nuevas. **Límite:** evaluación dialogada con retroalimentación, no examen independiente sin IA ni certificación de dominio formal completo. Mantener refuerzo espaciado de costes de operaciones internas y de entradas con dimensiones independientes.
+
+**Evidencia asociada:** `expediente/EVIDENCIAS.md`, E-014. **Conclusión:** objetivos esenciales alcanzados, sin necesidad de prolongar la unidad; currículo maestro sin cambios.
+
 ### Próximo punto
 
-**E01U05 — Complejidad algorítmica: PENDIENTE DE INICIAR.** Abrir un chat nuevo con el traspaso académico cuando el estudiante lo decida. Consultar la sección correspondiente de `curriculum/CURRICULUM_MAESTRO.md` antes de empezar. Mantener el currículo estable, diagnosticar conocimientos previos y profundizar en el análisis de costes sin asumir dominio por haber utilizado informalmente O(1) y O(n) en E01U04.
+**E01U06 — Algoritmos fundamentales: PENDIENTE DE INICIAR.** Consultar la sección 5.6 de `curriculum/CURRICULUM_MAESTRO.md` y abrir con diagnóstico aplicado breve. Mantener currículo estable, autonomía progresiva y evaluar implementación, corrección, invariantes y complejidad.
