@@ -1,6 +1,6 @@
 # Registro de evidencias
 
-**Última actualización:** 2026-09-30  
+**Última actualización:** 2026-11-13  
 **Estado:** línea base inicial tras Etapa 0
 
 Este archivo registra evidencias concretas utilizadas para justificar el expediente académico.
@@ -475,6 +475,36 @@ Práctica integradora guiada al cierre de E01U04: diseño e implementación en P
 ## Impacto académico
 
 Apoya el cierre de E01U04 por comprensión y aplicación funcional de estructuras de datos, con un grado de autonomía parcial y retroalimentación explícita. Aporta evidencia a C1, C2 y C3 y de corrección de errores a C4; no implica por sí sola promoción de nivel competencial. El estudio formal de costes queda para E01U05.
+
+---
+
+# E-014 — E01U05: análisis de complejidad y optimización
+
+**Fecha:** 2026-11-13  
+**Competencias relacionadas:** C1, C2, C4
+
+## Contexto
+
+Unidad de complejidad algorítmica evaluada mediante diálogo técnico, resolución de ejercicios nuevos y refactorización de un algoritmo de ordenación. No fue una evaluación completamente cerrada sin IA.
+
+## Evidencia observada
+
+- Reconoció y justificó costes temporales O(1), O(log n), O(n), O(n log n), O(n²) y O(nm) y espacios O(1)/O(n), distinguiendo el tamaño de distintas entradas.
+- Analizó búsquedas, bucles consecutivos y anidados y costes de operaciones internas; comprendió el coste acumulado de bucles cuyo trabajo interior crece o decrece.
+- Utilizó un `set` junto a una lista para deduplicar preservando orden, corrigió autónomamente un error de registro en el conjunto y justificó complejidad esperada O(n).
+- Diseñó una variante de inserción in-place para ordenar listas, corrigió problemas de índices y terminación, sustituyó `pop`/`insert` por intercambios adyacentes O(1) y añadió corte anticipado; identificó costes y restricciones de memoria.
+- En evaluación integradora: acertó O(n) tiempo y espacio para agregación con diccionario/listas; O(n log n) temporal y O(n) espacial para filtrado y ordenación; y O(nm) temporal, O(n) espacial para búsqueda de coincidencias entre dos listas. Propuso convertir la lista de bloqueados en set para acelerar consultas conservando orden y repeticiones del resultado.
+
+## Carencias o matices detectados
+
+- En un ejercicio con `range(i)` variable dedujo inicialmente la complejidad por el bucle exterior sin sumar el trabajo interior; corrigió el análisis tras recorrido guiado.
+- En la evaluación de coincidencias, inicialmente llamó O(n) al tiempo de la versión optimizada sin incluir O(m) de construcción del set y no contabilizó de entrada su memoria auxiliar O(m); asimiló O(n+m) y el caso de m fijo.
+- Requiere seguir distinguiendo el coste promedio de hashing del peor caso patológico; análisis matemático formal y condiciones de amortización todavía introductorios.
+- La evidencia combina razonamiento autónomo y corrección con asistencia; no implica autonomía total en algoritmos desconocidos.
+
+## Impacto académico
+
+Justifica el cierre de E01U05 por comprensión suficiente y transferible a problemas habituales, con refuerzo puntual pendiente. Fortalece C2 y C1 y aporta evidencia de debugging a C4, pero no promueve automáticamente el nivel de C2; se mantendrá en 2 hasta observar aplicación autónoma sostenida de algoritmos fundamentales, invariantes y casos límite en E01U06/E01U07.
 
 ---
 
