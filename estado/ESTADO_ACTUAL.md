@@ -1,12 +1,13 @@
 # Estado actual
 
-**Última actualización:** 2026-12-21
+**Última actualización:** 2026-12-24
 
 ## Dónde estamos
 
 - **Etapa 1 — Fundamentos de programación y Computer Science:** EN CURSO.
 - Etapa 0 (Diagnóstico y Rebase): completada.
-- **Punto de reanudación:** `E01U06 — Algoritmos fundamentales`, pendiente de iniciar. Consultar §5.6 de `curriculum/CURRICULUM_MAESTRO.md` y abrir con un diagnóstico aplicado breve (2-3 problemas).
+- **E01U06 — Algoritmos fundamentales: EN CURSO** (iniciada 2026-12-21). Diagnóstico aplicado cerrado. Hecho con soluciones propias: acumulación y deduplicación, búsqueda binaria con invariante, ordenación por inserción y merge sort, recursión, recorridos de árboles y grafos (anchura, profundidad, distancias) y una práctica integradora de pesadas (`sorted` con `key` incluido). Detalle en `HISTORICO_ESTADO.md`.
+- **Punto de reanudación:** repaso de selección, quicksort y estabilidad; comprensiones y generadores; tabla "Reconocer qué necesitas" con enunciados nuevos; después, mini-examen cerrado sin IA para cerrar la unidad. Teoría de base: tema 1.6 del libro del Proyecto.
 
 ## Unidades cerradas
 
@@ -29,6 +30,8 @@ Lógica, debugging, lectura causal de código, descomposición, intuición algor
 - Operadores de frontera (`<` / `<=`) según el valor límite permitido.
 - Costes de operaciones auxiliares (p. ej. construir un set) y entradas con dimensiones independientes (n y m).
 - Precisión al expresar precondiciones como condiciones válidas.
+- Precisión de expresiones y valores iniciales: precedencia de operadores, `0` tratado como "vacío" al buscar máximos (usar `is None`), erratas de nombres y tipos compuestos (`list[tuple[str, int]]`). Hábito acordado: paréntesis de más y releer nombres.
+- Abstracción: se bloquea cuando se introducen varios conceptos nuevos a la vez. Método que funciona: traza a mano primero, código después, un concepto nuevo por paso y pistas únicas.
 - Typing, testing sistemático, invariantes formales, diseño formal (pendientes de las etapas siguientes).
 - Aún no hay evaluación **cerrada sin IA**: todas las evidencias son acompañadas.
 

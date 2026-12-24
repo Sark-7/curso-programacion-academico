@@ -289,6 +289,24 @@ Evaluación integradora conversacional de tres ejercicios: (1) agregación por d
 
 **Evidencia asociada:** `expediente/EVIDENCIAS.md`, E-014. **Conclusión:** objetivos esenciales alcanzados, sin necesidad de prolongar la unidad; currículo maestro sin cambios.
 
+### Sesión E01U06 — Algoritmos fundamentales (2026-12-21 a 2026-12-24)
+
+**Estado: EN CURSO.**
+
+Trabajado con soluciones propias:
+
+- diagnóstico aplicado de tres problemas: acumulación y filtrado (`kilos_de`, O(n)), búsqueda binaria y su coste (unas 20 comparaciones con 1.000.000 de elementos) e intersección de dos listas con y sin `set` (O(n·m) frente a O(n+m));
+- búsqueda binaria implementada y corregida: detectó él mismo el bucle infinito y el falso negativo en los extremos, y fijó el invariante "posiciones aún candidatas";
+- ejercicios de refuerzo: primer repetido (O(n), `set` creado dentro de la función) y segundo mayor distinto sin ordenar (arranque con `None`, `is None`);
+- ordenación: reinventó la inserción desde cero y analizó su coste según el orden de entrada; escribió la mezcla de dos listas ordenadas (O(n+m), dos punteros) y un merge sort recursivo (O(n log n), memoria O(n), profundidad O(log n));
+- recursión: suma recursiva, límite de pila (`RecursionError`) y regla de profundidad logarítmica frente a lineal;
+- recorridos: anchura y profundidad en árboles con cola y pila (apuntar hijos al revés con `reversed`), anchura en grafo con conjunto de vistos y distancias desde un origen;
+- práctica integradora con pesadas: totales por producto, producto con más kilos con empates y ranking con `sorted(..., key=..., reverse=True)`; coste `O(n + k log k)` con entradas independientes.
+
+**Observaciones:** errores recurrentes de precisión (precedencia, `0` como vacío, tipos compuestos, nombres); se bloquea cuando se juntan varios conceptos nuevos, y funciona mejor con traza a mano antes del código. La inserción ya constaba en E-014: esta vez la redescubrió sin ayuda.
+
+**Límites:** práctica acompañada, no evaluación cerrada sin IA. Pendiente de la unidad: selección, quicksort, estabilidad, comprensiones y generadores, "Reconocer qué necesitas" y mini-examen cerrado.
+
 ### Próximo punto
 
-**E01U06 — Algoritmos fundamentales: PENDIENTE DE INICIAR.** Consultar la sección 5.6 de `curriculum/CURRICULUM_MAESTRO.md` y abrir con diagnóstico aplicado breve. Mantener currículo estable, autonomía progresiva y evaluar implementación, corrección, invariantes y complejidad.
+**E01U06 — Algoritmos fundamentales: EN CURSO.** Completar los pendientes anteriores y cerrar con mini-examen cerrado sin IA. Mantener currículo estable, autonomía progresiva y evaluar implementación, corrección, invariantes y complejidad.
