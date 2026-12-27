@@ -307,6 +307,16 @@ Trabajado con soluciones propias:
 
 **Límites:** práctica acompañada, no evaluación cerrada sin IA. Pendiente de la unidad: selección, quicksort, estabilidad, comprensiones y generadores, "Reconocer qué necesitas" y mini-examen cerrado.
 
+### Sesión E01U06 — repaso y mini-examen cerrado parcial (2026-12-26 a 2026-12-27)
+
+**Estado: EN CURSO.**
+
+Trabajado con soluciones propias: selección, estabilidad (selección no estable, inserción y su merge sort sí gracias a `<` en la mezcla), quicksort y el efecto del pivote, comprensiones y generadores, y los cuatro patrones de "Reconocer qué necesitas".
+
+**Mini-examen cerrado parcial (E-015):** cuatro ejercicios sin libro ni pistas. Código correcto en `primero_mayor_o_igual` y `top_3_gasto`; `mas_frecuente` correcto tras corregir un fallo detectado en una traza; `alcanzables` en blanco. Los costes de tiempo de los tres entregados fueron incorrectos (O(n·k), O(n log n) y O(n·k) en lugar de O(n), O(log n) y O(n + k log k)).
+
+**Conclusión:** comprensión sólida de búsqueda, ordenación, recursión y recorridos; carencia concreta en costes en frío y en la escritura de grafos sin apoyo. La unidad no se cierra. Ruta de salida en `ESTADO_ACTUAL.md`.
+
 ### Próximo punto
 
-**E01U06 — Algoritmos fundamentales: EN CURSO.** Completar los pendientes anteriores y cerrar con mini-examen cerrado sin IA. Mantener currículo estable, autonomía progresiva y evaluar implementación, corrección, invariantes y complejidad.
+**E01U06 — Algoritmos fundamentales: EN CURSO.** Seguir la ruta de salida de `ESTADO_ACTUAL.md` (costes, grafos y segundo mini-examen cerrado) y cerrar con texto de evidencias y competencias. Mantener currículo estable, autonomía progresiva y evaluar implementación, corrección, invariantes y complejidad.

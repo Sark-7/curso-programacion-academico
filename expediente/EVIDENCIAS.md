@@ -508,6 +508,35 @@ Justifica el cierre de E01U05 por comprensión suficiente y transferible a probl
 
 ---
 
+# E-015 — E01U06: mini-examen cerrado parcial de algoritmos fundamentales
+
+**Fecha:** 2026-12-27  
+**Competencias relacionadas:** C1, C2, C4
+
+## Contexto
+
+Mini-examen de cuatro ejercicios al final de la sesión de E01U06, sin libro ni pistas del asistente y con ejecución de Python permitida. No es una evaluación independiente sin IA: el asistente propuso y corrigió las pruebas, y el estudiante pudo repetir las entregas tras recibir los resultados.
+
+## Evidencia observada
+
+- `primero_mayor_o_igual` (búsqueda binaria con límite inferior): correcto a la primera, con fronteras (`<=`, `medio + 1`, `medio - 1`), casos límite y un invariante parcial escrito por él mismo.
+- `top_3_gasto` (acumulación por grupos y ordenación con clave compuesta): correcto a la primera, con desempate alfabético.
+- `mas_frecuente` (conteo con diccionario): lógica correcta, aunque con un fallo inicial al no actualizar el máximo; lo corrigió por sí mismo tras trazar un caso que se le propuso.
+- Durante la sesión resolvió con soluciones propias: mezcla de listas ordenadas, merge sort recursivo, recorridos en anchura y profundidad y distancias en grafos, y una práctica de acumulación por grupos con `sorted` y `key`.
+
+## Carencias o matices detectados
+
+- **Costes de tiempo incorrectos en los tres ejercicios entregados:** dio O(n·k) y O(n·k) para los de diccionario (debía ser O(n) y O(n + k log k)) y O(n log n) para la búsqueda binaria (debía ser O(log n)). Trata cada acceso a un diccionario como si recorriera las claves.
+- El ejercicio de alcanzables en un grafo con ciclos se entregó en blanco, aunque había escrito antes la anchura con conjunto de vistos que lo resolvía.
+- Errores recurrentes de precisión: valor inicial a `0` en máximos, condiciones sobre `0` como "vacío" y tipos compuestos mal escritos.
+- La redacción de invariantes le resulta poco natural: los ve como evidentes.
+
+## Impacto académico
+
+Aporta evidencia a C1 y C2 (búsqueda, ordenación, recorridos) y a C4 (debugging con trazas). No justifica el cierre de E01U06: el análisis de costes y el ejercicio de grafos quedan pendientes de un segundo mini-examen cerrado. Mantiene C2 en nivel 2.
+
+---
+
 # Criterio para nuevas evidencias
 
 Una nueva evidencia debe registrar, como mínimo:

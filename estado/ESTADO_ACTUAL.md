@@ -1,13 +1,19 @@
 # Estado actual
 
-**Última actualización:** 2026-12-24
+**Última actualización:** 2026-12-27
 
 ## Dónde estamos
 
 - **Etapa 1 — Fundamentos de programación y Computer Science:** EN CURSO.
 - Etapa 0 (Diagnóstico y Rebase): completada.
 - **E01U06 — Algoritmos fundamentales: EN CURSO** (iniciada 2026-12-21). Diagnóstico aplicado cerrado. Hecho con soluciones propias: acumulación y deduplicación, búsqueda binaria con invariante, ordenación por inserción y merge sort, recursión, recorridos de árboles y grafos (anchura, profundidad, distancias) y una práctica integradora de pesadas (`sorted` con `key` incluido). Detalle en `HISTORICO_ESTADO.md`.
-- **Punto de reanudación:** repaso de selección, quicksort y estabilidad; comprensiones y generadores; tabla "Reconocer qué necesitas" con enunciados nuevos; después, mini-examen cerrado sin IA para cerrar la unidad. Teoría de base: tema 1.6 del libro del Proyecto.
+- Repasados también (2026-12-26): selección, quicksort, estabilidad, comprensiones, generadores y "Reconocer qué necesitas". **Mini-examen cerrado parcial hecho (2026-12-27, E-015):** código bien en búsqueda binaria y ordenación con clave, costes de tiempo mal en los tres ejercicios y ejercicio de grafo en blanco. La unidad **no se cierra todavía**.
+- **Ruta de salida de E01U06 (unas 2 h en total):**
+  1. Costes (45 min): tabla de costes de dict, set y búsqueda binaria; rehacer a mano los costes del examen; tres enunciados nuevos solo de coste.
+  2. Grafos (40 min): rehacer `alcanzables` partiendo de la anchura con vistos y probar con los tres ejemplos.
+  3. Segundo mini-examen cerrado (40 min): un ejercicio de costes, uno de grafo o árbol y uno de búsqueda u ordenación con fronteras.
+  4. **Criterio de cierre:** costes correctos en 2 de 3, grafo resuelto sin pistas y código correcto con corrección propia como mucho. Después, texto de evidencias y competencias y paso a E01U07.
+- Teoría de base: tema 1.6 del libro del Proyecto.
 
 ## Unidades cerradas
 
@@ -28,7 +34,7 @@ Lógica, debugging, lectura causal de código, descomposición, intuición algor
 ## Deudas abiertas (refuerzo espaciado)
 
 - Operadores de frontera (`<` / `<=`) según el valor límite permitido.
-- Costes de operaciones auxiliares (p. ej. construir un set) y entradas con dimensiones independientes (n y m).
+- Costes de operaciones auxiliares (p. ej. construir un set) y entradas con dimensiones independientes (n y m). **Reforzada en E-015:** trata cada acceso a un diccionario como O(k) en lugar de O(1) de media y no reconoce el O(log n) de la búsqueda binaria al calcular costes en frío.
 - Precisión al expresar precondiciones como condiciones válidas.
 - Precisión de expresiones y valores iniciales: precedencia de operadores, `0` tratado como "vacío" al buscar máximos (usar `is None`), erratas de nombres y tipos compuestos (`list[tuple[str, int]]`). Hábito acordado: paréntesis de más y releer nombres.
 - Abstracción: se bloquea cuando se introducen varios conceptos nuevos a la vez. Método que funciona: traza a mano primero, código después, un concepto nuevo por paso y pistas únicas.
