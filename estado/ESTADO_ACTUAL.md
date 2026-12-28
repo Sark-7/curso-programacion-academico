@@ -1,19 +1,14 @@
 # Estado actual
 
-**Última actualización:** 2026-12-27
+**Última actualización:** 2026-12-28
 
 ## Dónde estamos
 
 - **Etapa 1 — Fundamentos de programación y Computer Science:** EN CURSO.
 - Etapa 0 (Diagnóstico y Rebase): completada.
-- **E01U06 — Algoritmos fundamentales: EN CURSO** (iniciada 2026-12-21). Diagnóstico aplicado cerrado. Hecho con soluciones propias: acumulación y deduplicación, búsqueda binaria con invariante, ordenación por inserción y merge sort, recursión, recorridos de árboles y grafos (anchura, profundidad, distancias) y una práctica integradora de pesadas (`sorted` con `key` incluido). Detalle en `HISTORICO_ESTADO.md`.
-- Repasados también (2026-12-26): selección, quicksort, estabilidad, comprensiones, generadores y "Reconocer qué necesitas". **Mini-examen cerrado parcial hecho (2026-12-27, E-015):** código bien en búsqueda binaria y ordenación con clave, costes de tiempo mal en los tres ejercicios y ejercicio de grafo en blanco. La unidad **no se cierra todavía**.
-- **Ruta de salida de E01U06 (unas 2 h en total):**
-  1. Costes (45 min): tabla de costes de dict, set y búsqueda binaria; rehacer a mano los costes del examen; tres enunciados nuevos solo de coste.
-  2. Grafos (40 min): rehacer `alcanzables` partiendo de la anchura con vistos y probar con los tres ejemplos.
-  3. Segundo mini-examen cerrado (40 min): un ejercicio de costes, uno de grafo o árbol y uno de búsqueda u ordenación con fronteras.
-  4. **Criterio de cierre:** costes correctos en 2 de 3, grafo resuelto sin pistas y código correcto con corrección propia como mucho. Después, texto de evidencias y competencias y paso a E01U07.
-- Teoría de base: tema 1.6 del libro del Proyecto.
+- E01U06 — Algoritmos fundamentales: **cerrada el 2026-12-28** (E-015 y E-016). Detalle en `HISTORICO_ESTADO.md`.
+- **Unidad en curso: E01U07 — Resolución sistemática de problemas** (tema 1.7 del libro del Proyecto, método de siete pasos). **Punto de reanudación:** leer el tema 1.7 hasta "Paso 3" y aplicar los pasos 1 a 3 a un enunciado nuevo, con ejemplos y casos límite escritos antes del código.
+- Criterio de ritmo acordado (2026-12-28): ponderar importancia frente a tiempo. Lo imprescindible se afianza en la unidad; lo que se pule con la práctica se anota como deuda y no se persigue desde la teoría.
 
 ## Unidades cerradas
 
@@ -24,6 +19,7 @@
 | E01U03 Funciones y descomposición | 2026-11-11 | evaluación conceptual |
 | E01U04 Estructuras de datos | 2026-11-13 | E-013 |
 | E01U05 Complejidad algorítmica | 2026-11-13 | E-014 |
+| E01U06 Algoritmos fundamentales | 2026-12-28 | E-015, E-016 |
 
 Detalle de cada cierre: `estado/HISTORICO_ESTADO.md`.
 
@@ -34,11 +30,12 @@ Lógica, debugging, lectura causal de código, descomposición, intuición algor
 ## Deudas abiertas (refuerzo espaciado)
 
 - Operadores de frontera (`<` / `<=`) según el valor límite permitido.
-- Costes de operaciones auxiliares (p. ej. construir un set) y entradas con dimensiones independientes (n y m). **Reforzada en E-015:** trata cada acceso a un diccionario como O(k) en lugar de O(1) de media y no reconoce el O(log n) de la búsqueda binaria al calcular costes en frío.
+- Costes de operaciones auxiliares (p. ej. construir un set) y entradas con dimensiones independientes (n y m). En E-015 trató cada acceso a un diccionario como O(k) por leer dos bucles seguidos como anidados; en E-016 los costes salieron bien. Queda ajustar la cota de memoria cuando hay varias variables (n, k, r): usar la más precisa. Hábito: mirar la sangría (seguidos se suman, anidados se multiplican).
 - Precisión al expresar precondiciones como condiciones válidas.
 - Precisión de expresiones y valores iniciales: precedencia de operadores, `0` tratado como "vacío" al buscar máximos (usar `is None`), erratas de nombres y tipos compuestos (`list[tuple[str, int]]`). Hábito acordado: paréntesis de más y releer nombres.
 - Abstracción: se bloquea cuando se introducen varios conceptos nuevos a la vez. Método que funciona: traza a mano primero, código después, un concepto nuevo por paso y pistas únicas.
-- Typing, testing sistemático, invariantes formales, diseño formal (pendientes de las etapas siguientes).
+- Casos límite: ejecutar los ejemplos del enunciado antes de entregar (en E-016 falló uno ya declarado) y escribir la lista de casos pensados.
+- Typing, testing sistemático, invariantes formales (le cuesta redactarlos aunque los aplica), diseño formal (pendientes de las etapas siguientes). Se pulen con la práctica, sin ejercicios específicos.
 - Aún no hay evaluación **cerrada sin IA**: todas las evidencias son acompañadas.
 
 ## Criterio de ejecución

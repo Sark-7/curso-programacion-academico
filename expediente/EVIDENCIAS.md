@@ -537,6 +537,36 @@ Aporta evidencia a C1 y C2 (búsqueda, ordenación, recorridos) y a C4 (debuggin
 
 ---
 
+# E-016 — E01U06: algoritmos fundamentales (cierre)
+
+**Fecha:** 2026-12-28  
+**Competencias relacionadas:** C1, C2, C4
+
+## Contexto
+
+Cierre de la unidad tras repasar costes y grafos, con un segundo mini-examen cerrado de tres ejercicios: sin libro ni pistas, con ejecución de Python permitida y entrega conjunta. Supervisado por el asistente, que propuso las pruebas y los ejemplos; no es una evaluación independiente sin IA.
+
+## Evidencia observada
+
+- `distancia` (recorrido en anchura con distancias, `deque` y conjunto de vistos) resuelta sin pistas, devolviendo al encontrar el destino y con coste O(V + A) tiempo y O(V) memoria correctos.
+- `ultimo_menor_o_igual` (búsqueda binaria con repetidos y lista vacía) correcta a la primera, con coste O(log n) y O(1).
+- Costes de tiempo correctos en los tres ejercicios, con acceso a diccionarios y conjuntos tratado como O(1) de media y términos independientes (n, k, r) sin simplificar indebidamente. Reconoció por sí mismo que el fallo de E-015 fue de lectura de estructura (bucles seguidos leídos como anidados) y no de concepto.
+- En el repaso previo escribió `alcanzables`, detectó que `deque(origen)` itera un `str` por letras y decidió proteger los nodos sin entrada con `.get(nodo, [])`.
+- Corrigió por su cuenta, tras ejecutar un caso límite, el orden de las comprobaciones de `distancia` para el caso origen igual a destino con nodo sin entrada.
+
+## Carencias o matices detectados
+
+- Cota de memoria válida pero no ajustada en el primer ejercicio (O(n) en lugar de O(k)).
+- Un caso límite declarado en el enunciado falló hasta ejecutarlo; no entregó la lista de casos límite pedida.
+- Un nombre de variable (`distancia`) tapa el de la función.
+- La redacción de invariantes sigue costándole, aunque los aplica correctamente en el código.
+
+## Impacto académico
+
+Justifica el cierre de E01U06 por comprensión suficiente y transferible a problemas habituales de búsqueda, ordenación, recursión y recorridos. Aporta evidencia a C1 y C2 y a C4 (depuración con casos límite). No modifica niveles: C2 se mantiene en 2 hasta observar el uso autónomo de estos algoritmos en E01U07 o en un proyecto sin supervisión.
+
+---
+
 # Criterio para nuevas evidencias
 
 Una nueva evidencia debe registrar, como mínimo:
