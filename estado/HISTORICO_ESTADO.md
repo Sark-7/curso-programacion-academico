@@ -317,6 +317,18 @@ Trabajado con soluciones propias: selección, estabilidad (selección no estable
 
 **Conclusión:** comprensión sólida de búsqueda, ordenación, recursión y recorridos; carencia concreta en costes en frío y en la escritura de grafos sin apoyo. La unidad no se cierra. Ruta de salida en `ESTADO_ACTUAL.md`.
 
+### Cierre de E01U06 (2026-12-28)
+
+**Estado: CERRADA.**
+
+Paso previo al cierre: repaso de costes con una tabla corta de referencia (dict y set O(1) de media, búsqueda binaria O(log n), slicing copia). El fallo de E-015 se debió a leer dos bucles seguidos como anidados, no a un hueco conceptual; hábito acordado: mirar la sangría. Después escribió `alcanzables` con `deque` y conjunto de vistos, corrigió por sí mismo `deque(origen)` (un `str` se itera por letras) y propuso proteger los nodos sin entrada con `.get(nodo, [])`.
+
+**Segundo mini-examen cerrado (E-016):** sin libro ni pistas, con Python permitido. `distancia` (anchura con distancias) y `ultimo_menor_o_igual` (búsqueda binaria con repetidos) correctos; costes de tiempo y memoria bien en los tres ejercicios, con una cota de memoria válida pero no ajustada en el primero (O(n) frente a O(k)). Un caso límite declarado (origen igual a destino con nodo sin entrada) falló hasta ejecutarlo y lo corrigió él solo.
+
+**Criterio de cierre cumplido:** costes correctos, grafo sin pistas y código correcto con una corrección propia. No es evaluación independiente sin IA. Niveles de competencias sin cambios.
+
+**Criterio de ritmo acordado:** ponderar importancia frente a tiempo; lo que se pule con la práctica se anota como deuda y no se persigue desde la teoría.
+
 ### Próximo punto
 
-**E01U06 — Algoritmos fundamentales: EN CURSO.** Seguir la ruta de salida de `ESTADO_ACTUAL.md` (costes, grafos y segundo mini-examen cerrado) y cerrar con texto de evidencias y competencias. Mantener currículo estable, autonomía progresiva y evaluar implementación, corrección, invariantes y complejidad.
+**E01U07 — Resolución sistemática de problemas: EN CURSO.** Tema 1.7 del libro (siete pasos: comprender, modelar, elegir estructuras, invariantes, implementar, verificar, analizar coste). Empezar por los pasos 1 a 3 con un enunciado nuevo: ejemplos y casos límite por escrito antes de programar. Un concepto nuevo por paso, traza a mano antes del código.
